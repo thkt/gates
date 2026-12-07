@@ -145,7 +145,7 @@ jobs:
       - name: Install cargo-audit
         uses: taiki-e/install-action@67729d5c413db75907f0ad1e39bb04b9c868ff60 # v2.85.7
         with:
-          tool: cargo-audit@0.22.1
+          tool: cargo-audit@0.23.0
 
       - name: Deny check
         run: cargo deny check
